@@ -1,0 +1,568 @@
+[
+  {
+    "id": "sig-001",
+    "title": "[P1] Checkout — payment intent succeeded but order stuck in \"processing\" for 14+ minutes; customers refreshing and duplicate charges feared (prod, EU region)",
+    "summary": "Stripe shows success webhook fired twice; our order service never transitioned to confirmed.",
+    "description": "Observed on prod. Stripe dashboard shows payment_intent.succeeded. OMS still shows processing. No DLQ errors visible. Need correlation on checkout-orders-worker.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Monitoring",
+    "owner": "Jordan Lee",
+    "tags": [
+      "checkout",
+      "payments",
+      "checkout",
+      "prod"
+    ],
+    "createdAt": "2026-04-18T11:22:00.000Z",
+    "score": 94
+  },
+  {
+    "id": "sig-002",
+    "title": "RE: RE: RE: FW: Legal hold — export all comms tagged \"acme-renewal\" including threads where subject line changed (need before Friday COB; sorry for long thread)",
+    "summary": "Legal requested a comprehensive export; scope keeps expanding.",
+    "description": "Thread is messy. Need structured export with message IDs. Some messages only in Slack.",
+    "status": "reviewed",
+    "priority": "medium",
+    "source": "Email",
+    "owner": "Priya Shah",
+    "tags": [
+      "legal",
+      "export",
+      "legal"
+    ],
+    "createdAt": "2026-04-17T09:10:00.000Z",
+    "score": 71
+  },
+  {
+    "id": "sig-003",
+    "title": "Auth: spike in 401s after deploy",
+    "summary": "401 rate tripled on /api/v2/*",
+    "description": "Correlates with auth middleware rollout. Rollback candidate.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Monitoring",
+    "owner": null,
+    "tags": [
+      "auth",
+      "deploy"
+    ],
+    "createdAt": "2026-04-16T14:00:00.000Z",
+    "score": 88
+  },
+  {
+    "id": "sig-004",
+    "title": "Slack bot missed @mentions in #incidents",
+    "summary": "Pager did not fire for two threads.",
+    "description": "Bot rate limited; needs backoff tuning.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "Slack",
+    "owner": null,
+    "tags": [
+      "slack",
+      "bot"
+    ],
+    "createdAt": "2026-04-16T08:30:00.000Z",
+    "score": 42
+  },
+  {
+    "id": "sig-005",
+    "title": "User report: CSV export empty",
+    "summary": "Export file has headers only.",
+    "description": "Repro on Windows Excel only.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "User Report",
+    "owner": null,
+    "tags": [
+      "export",
+      "csv",
+      "csv"
+    ],
+    "createdAt": "2026-04-15T19:45:00.000Z",
+    "score": 55
+  },
+  {
+    "id": "sig-006",
+    "title": "Typo in tooltip",
+    "summary": "Settings tooltip says \"clik\".",
+    "description": "Minor copy fix.",
+    "status": "reviewed",
+    "priority": "low",
+    "source": "User Report",
+    "owner": "Alex Kim",
+    "tags": [
+      "copy",
+      "settings"
+    ],
+    "createdAt": "2026-04-10T12:00:00.000Z",
+    "score": 3
+  },
+  {
+    "id": "sig-007",
+    "title": "Dark mode: low contrast on tertiary text",
+    "summary": "WCAG audit follow-up.",
+    "description": "Token tweak for text-tertiary in dark theme.",
+    "status": "reviewed",
+    "priority": "low",
+    "source": "Support",
+    "owner": "Morgan Wu",
+    "tags": [
+      "a11y",
+      "design"
+    ],
+    "createdAt": "2026-04-09T10:00:00.000Z",
+    "score": 7
+  },
+  {
+    "id": "sig-008",
+    "title": "Webhook signature mismatch partner X",
+    "summary": "Partner rotated secret; our staging still old.",
+    "description": "Coordinate secret rotation across envs.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Email",
+    "owner": "Sam Rivera",
+    "tags": [
+      "webhooks",
+      "partner"
+    ],
+    "createdAt": "2026-04-18T06:00:00.000Z",
+    "score": 96
+  },
+  {
+    "id": "sig-009",
+    "title": "Latency SLO breach: search API",
+    "summary": "p99 > 800ms for 20m window.",
+    "description": "Index warm-up issue after deploy.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Monitoring",
+    "owner": "Casey Nguyen",
+    "tags": [
+      "search",
+      "slo",
+      "search"
+    ],
+    "createdAt": "2026-04-18T07:15:00.000Z",
+    "score": 92
+  },
+  {
+    "id": "sig-010",
+    "title": "Email queue backlog",
+    "summary": "Support inbox SLA risk",
+    "description": "Need staffing triage.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Email",
+    "owner": "Riley Chen",
+    "tags": [
+      "support",
+      "sla"
+    ],
+    "createdAt": "2026-04-14T16:20:00.000Z",
+    "score": 68
+  },
+  {
+    "id": "sig-011",
+    "title": "Mobile: keyboard covers CTA",
+    "summary": "Bottom sheet forms",
+    "description": "iOS Safari focus scroll bug.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "Support",
+    "owner": "Jamie Ortiz",
+    "tags": [
+      "mobile",
+      "forms"
+    ],
+    "createdAt": "2026-04-13T11:00:00.000Z",
+    "score": 49
+  },
+  {
+    "id": "sig-012",
+    "title": "Feature flag cleanup",
+    "summary": "Remove post-launch flags",
+    "description": "Tech debt sweep.",
+    "status": "reviewed",
+    "priority": "low",
+    "source": "Slack",
+    "owner": "Taylor Brooks",
+    "tags": [
+      "flags",
+      "debt"
+    ],
+    "createdAt": "2026-04-12T09:00:00.000Z",
+    "score": 22
+  },
+  {
+    "id": "sig-013",
+    "title": "DB replica lag alert",
+    "summary": "5s replication delay",
+    "description": "Investigate network path.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Monitoring",
+    "owner": "Devon Patel",
+    "tags": [
+      "db",
+      "replica"
+    ],
+    "createdAt": "2026-04-18T05:40:00.000Z",
+    "score": 90
+  },
+  {
+    "id": "sig-014",
+    "title": "Invoice PDF address overflow",
+    "summary": "Long billing addresses clip.",
+    "description": "PDF layout engine.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "Support",
+    "owner": "Morgan Wu",
+    "tags": [
+      "billing",
+      "pdf"
+    ],
+    "createdAt": "2026-04-11T13:30:00.000Z",
+    "score": 38
+  },
+  {
+    "id": "sig-015",
+    "title": "SSO redirect loop edge case",
+    "summary": "IdP metadata stale",
+    "description": "SAML attribute mismatch.",
+    "status": "pending",
+    "priority": "high",
+    "source": "User Report",
+    "owner": "Avery Quinn",
+    "tags": [
+      "sso",
+      "saml"
+    ],
+    "createdAt": "2026-04-08T15:10:00.000Z",
+    "score": 77
+  },
+  {
+    "id": "sig-016",
+    "title": "Cron job skipped run",
+    "summary": "Scheduler drift",
+    "description": "Clock skew on worker pod.",
+    "status": "reviewed",
+    "priority": "medium",
+    "source": "Monitoring",
+    "owner": "Riley Chen",
+    "tags": [
+      "cron",
+      "ops"
+    ],
+    "createdAt": "2026-04-07T07:00:00.000Z",
+    "score": 44
+  },
+  {
+    "id": "sig-017",
+    "title": "Analytics: funnel drop",
+    "summary": "Step 3 abandonment up",
+    "description": "Possibly loading spinner.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "Email",
+    "owner": "Priya Shah",
+    "tags": [
+      "analytics",
+      "funnel"
+    ],
+    "createdAt": "2026-04-06T18:00:00.000Z",
+    "score": 51
+  },
+  {
+    "id": "sig-018",
+    "title": "API 429 from partner batch",
+    "summary": "Rate limit during sync",
+    "description": "Document burst limits.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "Email",
+    "owner": "Sam Rivera",
+    "tags": [
+      "api",
+      "partner"
+    ],
+    "createdAt": "2026-04-05T10:20:00.000Z",
+    "score": 62
+  },
+  {
+    "id": "sig-019",
+    "title": "Cache stampede on hot key",
+    "summary": "Thundering herd after TTL",
+    "description": "Add jitter / singleflight.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Monitoring",
+    "owner": "Casey Nguyen",
+    "tags": [
+      "cache",
+      "redis"
+    ],
+    "createdAt": "2026-04-18T04:00:00.000Z",
+    "score": 89
+  },
+  {
+    "id": "sig-020",
+    "title": "Email: delayed transactional",
+    "summary": "15m delay SMTP relay",
+    "description": "Third-party incident.",
+    "status": "reviewed",
+    "priority": "medium",
+    "source": "Support",
+    "owner": "Morgan Wu",
+    "tags": [
+      "email",
+      "deliverability"
+    ],
+    "createdAt": "2026-04-04T14:00:00.000Z",
+    "score": 33
+  },
+  {
+    "id": "sig-021",
+    "title": "Upload fails PNG > 8MB",
+    "summary": "Unclear validation message",
+    "description": "Better client error.",
+    "status": "pending",
+    "priority": "low",
+    "source": "User Report",
+    "owner": "Alex Kim",
+    "tags": [
+      "upload",
+      "validation"
+    ],
+    "createdAt": "2026-04-03T16:45:00.000Z",
+    "score": 19
+  },
+  {
+    "id": "sig-022",
+    "title": "GDPR export late",
+    "summary": "Manual process bottleneck",
+    "description": "Automation proposal.",
+    "status": "reviewed",
+    "priority": "high",
+    "source": "Email",
+    "owner": "Priya Shah",
+    "tags": [
+      "compliance",
+      "gdpr"
+    ],
+    "createdAt": "2026-04-02T12:00:00.000Z",
+    "score": 73
+  },
+  {
+    "id": "sig-023",
+    "title": "Chart blank on Safari",
+    "summary": "WebGL context lost",
+    "description": "SVG fallback.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "User Report",
+    "owner": "Jamie Ortiz",
+    "tags": [
+      "charts",
+      "safari"
+    ],
+    "createdAt": "2026-04-01T09:30:00.000Z",
+    "score": 46
+  },
+  {
+    "id": "sig-024",
+    "title": "Inventory mismatch SKU-12",
+    "summary": "Warehouse vs storefront",
+    "description": "Sync job mapping.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Support",
+    "owner": "Taylor Brooks",
+    "tags": [
+      "inventory",
+      "sync"
+    ],
+    "createdAt": "2026-03-31T08:00:00.000Z",
+    "score": 81
+  },
+  {
+    "id": "sig-025",
+    "title": "Password reset session bug",
+    "summary": "Session not rotated",
+    "description": "Auth team investigating.",
+    "status": "pending",
+    "priority": "high",
+    "source": "Monitoring",
+    "owner": "Jordan Lee",
+    "tags": [
+      "auth",
+      "security"
+    ],
+    "createdAt": "2026-03-30T17:00:00.000Z",
+    "score": 85
+  },
+  {
+    "id": "sig-026",
+    "title": "Marketing pixel error",
+    "summary": "Script throws in strict mode",
+    "description": "Defensive load.",
+    "status": "reviewed",
+    "priority": "low",
+    "source": "Slack",
+    "owner": "Avery Quinn",
+    "tags": [
+      "scripts",
+      "marketing"
+    ],
+    "createdAt": "2026-03-29T11:11:00.000Z",
+    "score": 12
+  },
+  {
+    "id": "sig-027",
+    "title": "ETL job finished late",
+    "summary": "Upstream delay",
+    "description": "Stakeholder comms.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "Email",
+    "owner": "Devon Patel",
+    "tags": [
+      "etl",
+      "data"
+    ],
+    "createdAt": "2026-03-28T06:30:00.000Z",
+    "score": 58
+  },
+  {
+    "id": "sig-028",
+    "title": "Calendar timezone bug CET",
+    "summary": "DST edge",
+    "description": "ICal export fix.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "User Report",
+    "owner": "Riley Chen",
+    "tags": [
+      "calendar",
+      "timezone"
+    ],
+    "createdAt": "2026-03-27T14:20:00.000Z",
+    "score": 47
+  },
+  {
+    "id": "sig-029",
+    "title": "NPS dip after pricing",
+    "summary": "Survey results",
+    "description": "Messaging review.",
+    "status": "reviewed",
+    "priority": "low",
+    "source": "Support",
+    "owner": "Morgan Wu",
+    "tags": [
+      "nps",
+      "pricing"
+    ],
+    "createdAt": "2026-03-26T13:00:00.000Z",
+    "score": 28
+  },
+  {
+    "id": "sig-030",
+    "title": "Flaky CI test",
+    "summary": "Order-dependent spec",
+    "description": "Isolate test data.",
+    "status": "reviewed",
+    "priority": "medium",
+    "source": "Slack",
+    "owner": "Casey Nguyen",
+    "tags": [
+      "ci",
+      "testing"
+    ],
+    "createdAt": "2026-03-25T07:45:00.000Z",
+    "score": 39
+  },
+  {
+    "id": "sig-031",
+    "title": "Search index lag",
+    "summary": "1h delay new docs",
+    "description": "Near-real-time backlog.",
+    "status": "pending",
+    "priority": "low",
+    "source": "Monitoring",
+    "owner": "Sam Rivera",
+    "tags": [
+      "search",
+      "indexing"
+    ],
+    "createdAt": "2026-03-24T10:00:00.000Z",
+    "score": 24
+  },
+  {
+    "id": "sig-032",
+    "title": "Refund spike post-promo",
+    "summary": "Finance review",
+    "description": "Rules check.",
+    "status": "reviewed",
+    "priority": "high",
+    "source": "Email",
+    "owner": "Priya Shah",
+    "tags": [
+      "finance",
+      "promo"
+    ],
+    "createdAt": "2026-03-23T15:00:00.000Z",
+    "score": 76
+  },
+  {
+    "id": "sig-033",
+    "title": "Video chunk upload slow",
+    "summary": "Small chunk size",
+    "description": "Tune uploader.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "User Report",
+    "owner": "Jamie Ortiz",
+    "tags": [
+      "upload",
+      "media"
+    ],
+    "createdAt": "2026-03-22T12:30:00.000Z",
+    "score": 41
+  },
+  {
+    "id": "sig-034",
+    "title": "Docs screenshots outdated",
+    "summary": "SSO article",
+    "description": "Update media.",
+    "status": "reviewed",
+    "priority": "low",
+    "source": "Support",
+    "owner": "Alex Kim",
+    "tags": [
+      "docs",
+      "sso"
+    ],
+    "createdAt": "2026-03-21T09:00:00.000Z",
+    "score": 15
+  },
+  {
+    "id": "sig-035",
+    "title": "Partner API deprecation notice",
+    "summary": "v1 sunset in 90d",
+    "description": "Communicate to integrations.",
+    "status": "pending",
+    "priority": "medium",
+    "source": "Email",
+    "owner": "Taylor Brooks",
+    "tags": [
+      "api",
+      "partner",
+      "api"
+    ],
+    "createdAt": "2026-03-20T11:00:00.000Z",
+    "score": 56
+  }
+]
